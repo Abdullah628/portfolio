@@ -1,5 +1,5 @@
 ---
-date: '1'
+date: '2'
 title: 'Zenops Studio — Asset Marketplace'
 cover: './zenops-studio.PNG'
 external: 'https://zenops.studio/'

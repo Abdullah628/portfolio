@@ -222,7 +222,7 @@ const StyledProject = styled.li`
     position: relative;
     z-index: 2;
     width: 100%;
-    max-width: 90%;
+    max-width: 82%;
     min-width: 0;
     margin: 25px 0 10px;
     padding: 0;
@@ -337,6 +337,30 @@ const StyledProject = styled.li`
         width: auto;
         height: 100%;
         filter: grayscale(100%) contrast(1) brightness(50%);
+      }
+    }
+
+    /* On wide screens, show projects in their real colours, slightly dimmed until hovered. */
+    @media (min-width: 769px) {
+      transition: var(--transition);
+
+      &:hover {
+        transform: translateY(-4px);
+      }
+
+      a {
+        background: transparent;
+
+        &:before {
+          background-color: rgba(10, 25, 47, 0.28);
+          mix-blend-mode: normal;
+          border-radius: var(--border-radius);
+        }
+      }
+
+      .img {
+        mix-blend-mode: normal;
+        filter: none;
       }
     }
   }
@@ -634,7 +658,7 @@ const Featured = () => {
 
                     <h3 className="project-title">
                       <a
-                        href={external}
+                        href={external || '#projects'}
                         onClick={e => {
                           e.preventDefault();
                           setActiveProject(frontmatter);
@@ -686,7 +710,7 @@ const Featured = () => {
 
                 <div className="project-image">
                   <a
-                    href={external ? external : github ? github : '#'}
+                    href={external || github || '#projects'}
                     onClick={e => {
                       e.preventDefault();
                       setActiveProject(frontmatter);

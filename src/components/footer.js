@@ -47,6 +47,7 @@ const StyledCredit = styled.div`
   line-height: 1;
 
   a {
+    display: block;
     padding: 10px;
   }
 
@@ -108,7 +109,7 @@ const Footer = () => {
         <a href="https://github.com/Abdullah628/portfolio">
           <div>Designed &amp; Built by Abdullah628</div>
 
-          {githubInfo.stars && githubInfo.forks && (
+          {githubInfo.stars > 0 && githubInfo.forks > 0 && (
             <div className="github-stats">
               <span>
                 <Icon name="Star" />
@@ -120,6 +121,9 @@ const Footer = () => {
               </span>
             </div>
           )}
+        </a>
+        <a href="https://brittanychiang.com" target="_blank" rel="noreferrer">
+          <div>Based on a design by Brittany Chiang</div>
         </a>
       </StyledCredit>
     </StyledFooter>

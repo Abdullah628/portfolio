@@ -1,5 +1,5 @@
 ---
-date: '2'
+date: '5'
 title: 'SpeakAI - English Practice App'
 cover: './speakai.PNG'
 github: 'https://github.com/Abdullah628/speakai-frontend'

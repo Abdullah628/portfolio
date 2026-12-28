@@ -125,8 +125,8 @@ const Hero = () => {
         production reliability. I build with strong API contracts, performance optimization,
         observability, and secure-by-design engineering, while selectively integrating AI where it
         improves system capability and developer velocity at{' '}
-        <a href="https://octopi-digital.com/" target="_blank" rel="noreferrer">
-          Octopi Digital LLC.
+        <a href="https://tenvelop.com/" target="_blank" rel="noreferrer">
+          Tenvelop.
         </a>
       </p>
     </>

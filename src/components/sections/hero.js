@@ -3,7 +3,7 @@ import { CSSTransition, TransitionGroup } from 'react-transition-group';
 import styled from 'styled-components';
 import { navDelay, loaderDelay } from '@utils';
 import { usePrefersReducedMotion } from '@hooks';
-import HeroAgent from '../heroAgent';
+import HeroSystem from '../heroSystem';
 
 const StyledHeroSection = styled.section`
   ${({ theme }) => theme.mixins.flexCenter};
@@ -37,7 +37,7 @@ const StyledHeroSection = styled.section`
     color: var(--slate);
     line-height: 1;
 
-    /* Beside the agent the headline needs a smaller size to stay on three lines. */
+    /* Beside the illustration the headline needs a smaller size to stay on three lines. */
     @media (min-width: 1081px) {
       font-size: clamp(40px, 4.2vw, 58px);
     }
@@ -171,7 +171,7 @@ const Hero = () => {
         </StyledHeroContent>
 
         <StyledHeroVisual>
-          <HeroAgent />
+          <HeroSystem />
         </StyledHeroVisual>
       </StyledHeroLayout>
     </StyledHeroSection>
